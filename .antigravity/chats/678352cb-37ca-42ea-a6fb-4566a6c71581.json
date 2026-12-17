@@ -4,5 +4,18 @@
   "createdAt": "2026-11-27T12:35:54.793Z",
   "filename": "678352cb-37ca-42ea-a6fb-4566a6c71581.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "99d066f9-f5da-4fd0-8021-2ba3886a42e3",
+      "role": "user",
+      "content": "แปลคำสั่งระบบจากภายนอกสำหรับคอมพิวเตอร์ มือถือ และแพลตฟอร์มอินเทอร์เน็ตเป็นภาษาไทย",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T18:22:51.767Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
